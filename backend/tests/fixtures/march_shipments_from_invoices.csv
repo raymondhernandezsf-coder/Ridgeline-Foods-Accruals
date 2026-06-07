@@ -1,0 +1,151 @@
+shipment_id,date,origin_city,origin_state,destination_city,destination_state,destination_zip,carrier,service_level,weight_lbs,units,residential,special_handling
+MARCH-0001-PLG-7668174,2026-03-02,Denver,CO,Pocatello,ID,83201,Peak Logistics,Standard,293.5,,FALSE,
+MARCH-0002-PLG-9116148,2026-03-03,Denver,CO,Idaho Falls,ID,83401,Peak Logistics,Standard,1312.9,,FALSE,
+MARCH-0003-PLG-2997927,2026-03-04,Denver,CO,Cheyenne,WY,82001,Peak Logistics,Standard,1657.8,,FALSE,"Liftgate, Inside Delivery"
+MARCH-0004-PLG-6678044,2026-03-05,Denver,CO,Idaho Falls,ID,83401,Peak Logistics,Standard,1879.7,,FALSE,
+MARCH-0005-PLG-1088762,2026-03-06,Denver,CO,Provo,UT,84601,Peak Logistics,Standard,1530.9,,FALSE,
+MARCH-0006-PLG-7221581,2026-03-07,Denver,CO,Casper,WY,82601,Peak Logistics,Standard,1367.0,,FALSE,
+MARCH-0007-PLG-5806156,2026-03-08,Denver,CO,Colorado Springs,CO,80901,Peak Logistics,Standard,1892.3,,FALSE,
+MARCH-0008-PLG-1179690,2026-03-09,Denver,CO,Provo,UT,84601,Peak Logistics,Standard,390.4,,FALSE,
+MARCH-0009-PLG-4886793,2026-03-10,Denver,CO,Laramie,WY,82070,Peak Logistics,Standard,65.9,,FALSE,
+MARCH-0010-PLG-7701385,2026-03-11,Denver,CO,Grand Junction,CO,81501,Peak Logistics,Standard,357.3,,FALSE,Liftgate
+MARCH-0011-PLG-2512732,2026-03-12,Denver,CO,Pueblo,CO,81001,Peak Logistics,Standard,777.3,,FALSE,
+MARCH-0012-PLG-4263591,2026-03-13,Denver,CO,Laramie,WY,82070,Peak Logistics,Standard,2617.2,,FALSE,
+MARCH-0013-PLG-5936726,2026-03-14,Denver,CO,Pueblo,CO,81001,Peak Logistics,Standard,890.4,,FALSE,Liftgate
+MARCH-0014-PLG-5196677,2026-03-15,Denver,CO,Colorado Springs,CO,80901,Peak Logistics,Standard,1995.7,,FALSE,
+MARCH-0015-PLG-8698199,2026-03-16,Denver,CO,Idaho Falls,ID,83401,Peak Logistics,Standard,1693.1,,FALSE,
+MARCH-0016-PLG-4697401,2026-03-17,Denver,CO,Provo,UT,84601,Peak Logistics,Standard,1208.4,,FALSE,
+MARCH-0017-PLG-5418274,2026-03-18,Denver,CO,Casper,WY,82601,Peak Logistics,Standard,1112.7,,FALSE,
+MARCH-0018-PLG-3994493,2026-03-19,Denver,CO,Colorado Springs,CO,80901,Peak Logistics,Standard,1613.4,,FALSE,
+MARCH-0019-PLG-4190481,2026-03-20,Denver,CO,Cheyenne,WY,82001,Peak Logistics,Standard,302.3,,FALSE,
+MARCH-0020-PLG-5189194,2026-03-21,Denver,CO,Fort Collins,CO,80521,Peak Logistics,Standard,156.9,,FALSE,
+MARCH-0021-PLG-9265544,2026-03-22,Denver,CO,Pocatello,ID,83201,Peak Logistics,Standard,101.3,,FALSE,
+MARCH-0022-PLG-5609255,2026-03-23,Denver,CO,Provo,UT,84601,Peak Logistics,Standard,3259.1,,FALSE,
+MARCH-0023-PLG-9024879,2026-03-24,Denver,CO,Laramie,WY,82070,Peak Logistics,Standard,151.3,,FALSE,"Liftgate, Inside Delivery"
+MARCH-0024-PLG-9694039,2026-03-25,Denver,CO,Salt Lake City,UT,84101,Peak Logistics,Standard,1110.3,,FALSE,Redelivery
+MARCH-0025-PLG-5357055,2026-03-26,Denver,CO,Colorado Springs,CO,80901,Peak Logistics,Standard,146.1,,FALSE,
+MARCH-0026-PLG-9367972,2026-03-27,Denver,CO,Cheyenne,WY,82001,Peak Logistics,Standard,265.0,,FALSE,
+MARCH-0027-PLG-4018040,2026-03-28,Denver,CO,Pueblo,CO,81001,Peak Logistics,Standard,1090.0,,FALSE,
+MARCH-0028-PLG-7390162,2026-03-01,Denver,CO,Laramie,WY,82070,Peak Logistics,Standard,1756.5,,FALSE,
+MARCH-0029-PLG-9673937,2026-03-02,Denver,CO,Fort Collins,CO,80521,Peak Logistics,Standard,514.3,,FALSE,"Liftgate, Inside Delivery"
+MARCH-0030-PLG-7684074,2026-03-03,Denver,CO,Cheyenne,WY,82001,Peak Logistics,Standard,959.0,,FALSE,
+MARCH-0031-PLG-8547311,2026-03-04,Denver,CO,Fort Collins,CO,80521,Peak Logistics,Standard,416.8,,FALSE,
+MARCH-0032-PLG-1332781,2026-03-05,Denver,CO,Pocatello,ID,83201,Peak Logistics,Standard,312.2,,FALSE,
+MARCH-0033-PLG-3928275,2026-03-06,Denver,CO,Cheyenne,WY,82001,Peak Logistics,Standard,1913.4,,FALSE,
+MARCH-0034-PLG-2315459,2026-03-07,Denver,CO,Billings,MT,59101,Peak Logistics,Standard,353.8,,FALSE,
+MARCH-0035-PLG-6660436,2026-03-08,Denver,CO,Cheyenne,WY,82001,Peak Logistics,Standard,1994.5,,FALSE,
+MARCH-0036-PLG-6316334,2026-03-09,Denver,CO,Laramie,WY,82070,Peak Logistics,Standard,1729.1,,FALSE,Liftgate
+MARCH-0037-PLG-7092894,2026-03-10,Denver,CO,Pocatello,ID,83201,Peak Logistics,Standard,1128.3,,FALSE,
+MARCH-0038-PLG-5221936,2026-03-11,Denver,CO,Provo,UT,84601,Peak Logistics,Standard,2576.7,,FALSE,Appointment Delivery
+MARCH-0039-HFL-3286742,2026-03-12,Denver,CO,Madison,WI,53701,Heartland Freight,Standard,790.6,,FALSE,Liftgate
+MARCH-0040-HFL-9253243,2026-03-13,Denver,CO,Springfield,MO,65801,Heartland Freight,Standard,866.0,,FALSE,
+MARCH-0041-HFL-4879150,2026-03-14,Denver,CO,Madison,WI,53701,Heartland Freight,Standard,910.1,,FALSE,
+MARCH-0042-HFL-8333427,2026-03-15,Denver,CO,Chicago,IL,60601,Heartland Freight,Standard,1436.4,,FALSE,
+MARCH-0043-HFL-7347794,2026-03-16,Denver,CO,Wichita,KS,67201,Heartland Freight,Standard,790.3,,FALSE,
+MARCH-0044-HFL-5561139,2026-03-17,Denver,CO,Rockford,IL,61101,Heartland Freight,Standard,804.5,,FALSE,
+MARCH-0045-HFL-4154127,2026-03-18,Denver,CO,Kansas City,KS,66101,Heartland Freight,Standard,1703.7,,FALSE,
+MARCH-0046-HFL-8596173,2026-03-19,Denver,CO,Chicago,IL,60601,Heartland Freight,Standard,613.5,,FALSE,
+MARCH-0047-HFL-3552641,2026-03-20,Denver,CO,Milwaukee,WI,53201,Heartland Freight,Standard,1819.1,,FALSE,
+MARCH-0048-HFL-5733096,2026-03-21,Denver,CO,Duluth,MN,55801,Heartland Freight,Standard,2361.2,,FALSE,
+MARCH-0049-HFL-1247041,2026-03-22,Denver,CO,Milwaukee,WI,53201,Heartland Freight,Standard,487.9,,FALSE,Inside Delivery
+MARCH-0050-HFL-9361693,2026-03-23,Denver,CO,Lincoln,NE,68501,Heartland Freight,Standard,699.1,,FALSE,
+MARCH-0051-HFL-3450947,2026-03-24,Denver,CO,Springfield,MO,65801,Heartland Freight,Standard,1298.7,,FALSE,
+MARCH-0052-HFL-4046805,2026-03-25,Denver,CO,Chicago,IL,60601,Heartland Freight,Standard,810.9,,FALSE,
+MARCH-0053-HFL-1211652,2026-03-26,Denver,CO,Rockford,IL,61101,Heartland Freight,Standard,2231.9,,FALSE,
+MARCH-0054-HFL-8431651,2026-03-27,Denver,CO,Chicago,IL,60601,Heartland Freight,Standard,2490.5,,FALSE,
+MARCH-0055-HFL-2576392,2026-03-28,Denver,CO,Duluth,MN,55801,Heartland Freight,Standard,1844.1,,FALSE,
+MARCH-0056-HFL-6236326,2026-03-01,Denver,CO,Minneapolis,MN,55401,Heartland Freight,Standard,1705.1,,FALSE,
+MARCH-0057-HFL-9739692,2026-03-02,Denver,CO,Springfield,MO,65801,Heartland Freight,Standard,576.6,,FALSE,
+MARCH-0058-HFL-4653880,2026-03-03,Denver,CO,Chicago,IL,60601,Heartland Freight,Standard,794.1,,FALSE,
+MARCH-0059-HFL-3007387,2026-03-04,Denver,CO,Iowa City,IA,52240,Heartland Freight,Standard,743.0,,FALSE,Liftgate
+MARCH-0060-HFL-8973718,2026-03-05,Denver,CO,Madison,WI,53701,Heartland Freight,Standard,1955.8,,FALSE,Liftgate
+MARCH-0061-HFL-2533463,2026-03-06,Denver,CO,St. Paul,MN,55101,Heartland Freight,Standard,1565.0,,FALSE,Inside Delivery
+MARCH-0062-HFL-3582322,2026-03-07,Denver,CO,Norfolk,NE,68701,Heartland Freight,Standard,2434.1,,FALSE,
+MARCH-0063-HFL-6827024,2026-03-08,Denver,CO,Iowa City,IA,52240,Heartland Freight,Standard,482.7,,FALSE,
+MARCH-0064-HFL-3260430,2026-03-09,Denver,CO,Lincoln,NE,68501,Heartland Freight,Standard,1832.5,,FALSE,
+MARCH-0065-HFL-5944490,2026-03-10,Denver,CO,Norfolk,NE,68701,Heartland Freight,Standard,2275.9,,FALSE,
+MARCH-0066-HFL-8858359,2026-03-11,Denver,CO,Kansas City,KS,66101,Heartland Freight,Standard,625.7,,FALSE,
+MARCH-0067-HFL-3690116,2026-03-12,Denver,CO,Milwaukee,WI,53201,Heartland Freight,Standard,2221.7,,FALSE,
+MARCH-0068-HFL-7159129,2026-03-13,Denver,CO,Chicago,IL,60601,Heartland Freight,Standard,1423.7,,FALSE,
+MARCH-0069-HFL-4112748,2026-03-14,Denver,CO,Madison,WI,53701,Heartland Freight,Standard,204.7,,FALSE,
+MARCH-0070-HFL-6380354,2026-03-15,Denver,CO,Chicago,IL,60601,Heartland Freight,Standard,1618.1,,FALSE,
+MARCH-0071-HFL-9792431,2026-03-16,Denver,CO,Iowa City,IA,52240,Heartland Freight,Standard,1727.3,,FALSE,
+MARCH-0072-HFL-6412330,2026-03-17,Denver,CO,St. Paul,MN,55101,Heartland Freight,Standard,1356.0,,FALSE,
+MARCH-0073-HFL-2118702,2026-03-18,Denver,CO,Wichita,KS,67201,Heartland Freight,Standard,1636.8,,FALSE,
+MARCH-0074-HFL-4390323,2026-03-19,Denver,CO,Des Moines,IA,50301,Heartland Freight,Standard,2076.5,,FALSE,
+MARCH-0075-HFL-7519606,2026-03-20,Denver,CO,Iowa City,IA,52240,Heartland Freight,Standard,1286.0,,FALSE,
+MARCH-0076-HFL-7146400,2026-03-21,Denver,CO,Lincoln,NE,68501,Heartland Freight,Standard,1436.3,,FALSE,
+MARCH-0077-HFL-4502044,2026-03-22,Denver,CO,Rockford,IL,61101,Heartland Freight,Standard,1553.8,,FALSE,
+MARCH-0078-HFL-2018380,2026-03-23,Denver,CO,Norfolk,NE,68701,Heartland Freight,Standard,2401.3,,FALSE,
+MARCH-0079-HFL-7191944,2026-03-24,Denver,CO,Springfield,MO,65801,Heartland Freight,Standard,1536.3,,FALSE,
+MARCH-0080-HFL-2180916,2026-03-25,Denver,CO,St. Paul,MN,55101,Heartland Freight,Standard,338.5,,FALSE,
+MARCH-0081-HFL-2698275,2026-03-26,Denver,CO,St. Louis,MO,63101,Heartland Freight,Standard,373.7,,FALSE,
+MARCH-0082-HFL-5173551,2026-03-27,Denver,CO,Duluth,MN,55801,Heartland Freight,Standard,1399.0,,FALSE,
+MARCH-0083-HFL-7005628,2026-03-28,Denver,CO,Duluth,MN,55801,Heartland Freight,Standard,1497.9,,FALSE,
+MARCH-0084-HFL-3798595,2026-03-01,Denver,CO,St. Paul,MN,55101,Heartland Freight,Standard,1275.9,,FALSE,
+MARCH-0085-HFL-9957363,2026-03-02,Denver,CO,Duluth,MN,55801,Heartland Freight,Standard,1472.7,,FALSE,
+MARCH-0086-HFL-6446792,2026-03-03,Denver,CO,Kansas City,KS,66101,Heartland Freight,Standard,2425.0,,FALSE,
+MARCH-0087-HFL-6426605,2026-03-04,Denver,CO,Kansas City,KS,66101,Heartland Freight,Standard,1164.9,,FALSE,
+MARCH-0088-HFL-5262908,2026-03-05,Denver,CO,Minneapolis,MN,55401,Heartland Freight,Standard,759.9,,FALSE,
+MARCH-0089-HFL-1581546,2026-03-06,Denver,CO,Milwaukee,WI,53201,Heartland Freight,Standard,2415.0,,FALSE,
+MARCH-0090-HFL-6064062,2026-03-07,Denver,CO,Kansas City,KS,66101,Heartland Freight,Standard,1580.1,,FALSE,
+MARCH-0091-HFL-1364088,2026-03-08,Denver,CO,Duluth,MN,55801,Heartland Freight,Standard,877.9,,FALSE,
+MARCH-0092-HFL-3595683,2026-03-09,Denver,CO,Kansas City,KS,66101,Heartland Freight,Standard,2327.4,,FALSE,
+MARCH-0093-HFL-7158628,2026-03-10,Denver,CO,Chicago,IL,60601,Heartland Freight,Standard,285.3,,FALSE,
+MARCH-0094-HFL-4647992,2026-03-11,Denver,CO,Omaha,NE,68101,Heartland Freight,Standard,755.6,,FALSE,Inside Delivery
+MARCH-0095-HFL-2599943,2026-03-12,Denver,CO,Iowa City,IA,52240,Heartland Freight,Standard,1911.7,,FALSE,
+MARCH-0096-HFL-1938227,2026-03-13,Denver,CO,Kansas City,KS,66101,Heartland Freight,Standard,293.6,,FALSE,
+MARCH-0097-HFL-3022334,2026-03-14,Denver,CO,Norfolk,NE,68701,Heartland Freight,Standard,1027.4,,FALSE,
+MARCH-0098-HFL-7417066,2026-03-15,Denver,CO,Rockford,IL,61101,Heartland Freight,Standard,1976.3,,FALSE,
+MARCH-0099-HFL-3509536,2026-03-16,Denver,CO,Chicago,IL,60601,Heartland Freight,Standard,876.6,,FALSE,
+MARCH-0100-HFL-7591477,2026-03-17,Denver,CO,Norfolk,NE,68701,Heartland Freight,Standard,1335.8,,FALSE,Liftgate
+MARCH-0101-CEX-9068540,2026-03-18,Denver,CO,Oakland,CA,94612,Coastal Express,Standard,20.5,,TRUE,Residential
+MARCH-0102-CEX-9795418,2026-03-19,Denver,CO,Oakland,CA,94612,Coastal Express,Standard,27.5,,TRUE,Residential
+MARCH-0103-CEX-2503148,2026-03-20,Denver,CO,Sacramento,CA,95814,Coastal Express,Standard,14.4,,TRUE,Residential
+MARCH-0104-CEX-1406123,2026-03-21,Denver,CO,Los Angeles,CA,90001,Coastal Express,Standard,9.5,,FALSE,
+MARCH-0105-CEX-8389750,2026-03-22,Denver,CO,Long Beach,CA,90802,Coastal Express,Standard,35.2,,TRUE,Residential
+MARCH-0106-CEX-2439727,2026-03-23,Denver,CO,Long Beach,CA,90802,Coastal Express,Standard,7.0,,FALSE,
+MARCH-0107-CEX-5826554,2026-03-24,Denver,CO,Eugene,OR,97401,Coastal Express,Standard,9.3,,FALSE,
+MARCH-0108-CEX-6567967,2026-03-25,Denver,CO,Long Beach,CA,90802,Coastal Express,Standard,5.6,,TRUE,Residential
+MARCH-0109-CEX-9103837,2026-03-26,Denver,CO,San Diego,CA,92101,Coastal Express,Standard,13.5,,FALSE,
+MARCH-0110-CEX-9838222,2026-03-27,Denver,CO,San Francisco,CA,94102,Coastal Express,Standard,31.1,,TRUE,Residential
+MARCH-0111-CEX-1890622,2026-03-28,Denver,CO,San Diego,CA,92101,Coastal Express,Standard,6.6,,TRUE,Residential
+MARCH-0112-CEX-7043474,2026-03-01,Denver,CO,San Diego,CA,92101,Coastal Express,Standard,24.5,,TRUE,Residential
+MARCH-0113-CEX-7387106,2026-03-02,Denver,CO,Tacoma,WA,98401,Coastal Express,Standard,38.5,,TRUE,Residential
+MARCH-0114-CEX-9918107,2026-03-03,Denver,CO,Tacoma,WA,98401,Coastal Express,Standard,25.8,,TRUE,Residential
+MARCH-0115-CEX-9882115,2026-03-04,Denver,CO,Portland,OR,97201,Coastal Express,Standard,8.4,,TRUE,Residential + Liftgate
+MARCH-0116-CEX-6904121,2026-03-05,Denver,CO,San Francisco,CA,94102,Coastal Express,Standard,17.3,,FALSE,
+MARCH-0117-CEX-5323142,2026-03-06,Denver,CO,Seattle,WA,98101,Coastal Express,Standard,19.0,,TRUE,Residential
+MARCH-0118-CEX-5700872,2026-03-07,Denver,CO,San Francisco,CA,94102,Coastal Express,Standard,41.4,,TRUE,Residential
+MARCH-0119-CEX-7412371,2026-03-08,Denver,CO,Los Angeles,CA,90001,Coastal Express,Standard,13.9,,TRUE,Residential
+MARCH-0120-CEX-3562705,2026-03-09,Denver,CO,Eugene,OR,97401,Coastal Express,Standard,26.3,,TRUE,Residential
+MARCH-0121-CEX-4468811,2026-03-10,Denver,CO,Fresno,CA,93721,Coastal Express,Standard,21.9,,FALSE,
+MARCH-0122-CEX-6184132,2026-03-11,Denver,CO,Oakland,CA,94612,Coastal Express,Standard,31.4,,TRUE,Residential
+MARCH-0123-CEX-3435253,2026-03-12,Denver,CO,Tacoma,WA,98401,Coastal Express,Standard,33.6,,FALSE,
+MARCH-0124-CEX-2986209,2026-03-13,Denver,CO,Los Angeles,CA,90001,Coastal Express,Standard,31.5,,FALSE,
+MARCH-0125-CEX-7946441,2026-03-14,Denver,CO,Los Angeles,CA,90001,Coastal Express,Standard,12.8,,TRUE,Residential
+MARCH-0126-CEX-4153002,2026-03-15,Denver,CO,Sacramento,CA,95814,Coastal Express,Standard,43.0,,TRUE,Residential
+MARCH-0127-CEX-4874049,2026-03-16,Denver,CO,Bakersfield,CA,93301,Coastal Express,Standard,9.1,,FALSE,
+MARCH-0128-CEX-8996058,2026-03-17,Denver,CO,Los Angeles,CA,90001,Coastal Express,Standard,28.5,,FALSE,
+MARCH-0129-CEX-7500504,2026-03-18,Denver,CO,Sacramento,CA,95814,Coastal Express,Standard,1057.9,,FALSE,
+MARCH-0130-CEX-1251897,2026-03-19,Denver,CO,Los Angeles,CA,90001,Coastal Express,Standard,1602.2,,FALSE,
+MARCH-0131-CEX-4431982,2026-03-20,Denver,CO,San Diego,CA,92101,Coastal Express,Standard,2459.9,,FALSE,
+MARCH-0132-CEX-8676330,2026-03-21,Denver,CO,Tacoma,WA,98401,Coastal Express,Standard,944.2,,FALSE,
+MARCH-0133-CEX-7612751,2026-03-22,Denver,CO,Tacoma,WA,98401,Coastal Express,Standard,2308.7,,FALSE,
+MARCH-0134-CEX-1646123,2026-03-23,Denver,CO,Bakersfield,CA,93301,Coastal Express,Standard,1880.0,,FALSE,
+MARCH-0135-CEX-5122525,2026-03-24,Denver,CO,Portland,OR,97201,Coastal Express,Standard,1687.8,,FALSE,
+MARCH-0136-CEX-1827040,2026-03-25,Denver,CO,Tacoma,WA,98401,Coastal Express,Standard,1677.9,,FALSE,
+MARCH-0137-CEX-8087739,2026-03-26,Denver,CO,Seattle,WA,98101,Coastal Express,Standard,1123.6,,FALSE,
+MARCH-0138-CEX-8578236,2026-03-27,Denver,CO,Oakland,CA,94612,Coastal Express,Standard,1345.1,,FALSE,
+MARCH-0139-CEX-3270069,2026-03-28,Denver,CO,San Diego,CA,92101,Coastal Express,Standard,958.5,,FALSE,
+MARCH-0140-CEX-4387856,2026-03-01,Denver,CO,Long Beach,CA,90802,Coastal Express,Standard,1457.4,,FALSE,
+MARCH-0141-CEX-3751363,2026-03-02,Denver,CO,San Diego,CA,92101,Coastal Express,Standard,2245.8,,FALSE,
+MARCH-0142-CEX-2431206,2026-03-03,Denver,CO,Long Beach,CA,90802,Coastal Express,Standard,1978.0,,FALSE,
+MARCH-0143-CEX-7385526,2026-03-04,Denver,CO,Eugene,OR,97401,Coastal Express,Standard,1685.2,,FALSE,
+MARCH-0144-CEX-3719990,2026-03-05,Denver,CO,San Diego,CA,92101,Coastal Express,Standard,858.8,,FALSE,
+MARCH-0145-CEX-8486970,2026-03-06,Denver,CO,Fresno,CA,93721,Coastal Express,Standard,2237.2,,FALSE,
+MARCH-0146-CEX-5246497,2026-03-07,Denver,CO,Eugene,OR,97401,Coastal Express,Standard,1268.5,,FALSE,Liftgate
+MARCH-0147-CEX-9278999,2026-03-08,Denver,CO,San Francisco,CA,94102,Coastal Express,Standard,824.8,,FALSE,
+MARCH-0148-CEX-1110277,2026-03-09,Denver,CO,Fresno,CA,93721,Coastal Express,Standard,1217.9,,FALSE,
+MARCH-0149-CEX-4483580,2026-03-10,Denver,CO,Bakersfield,CA,93301,Coastal Express,Standard,1226.1,,FALSE,
+MARCH-0150-CEX-1544120,2026-03-11,Denver,CO,San Francisco,CA,94102,Coastal Express,Standard,865.9,,FALSE,

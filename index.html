@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ridgeline Foods Freight Accrual</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Ridgeline Foods</p>
+        <h1>Freight Accrual Close Desk</h1>
+      </div>
+      <div class="close-clock">
+        <span>April 2026 close</span>
+        <strong>BD 6 of 8</strong>
+      </div>
+    </header>
+
+    <main>
+      <section class="overview">
+        <div class="metric">
+          <span>Total accrual</span>
+          <strong id="total-accrual">$0</strong>
+          <small id="ci-range">$0 to $0</small>
+        </div>
+        <div class="metric">
+          <span>Expected improvement</span>
+          <strong id="improvement">$0</strong>
+          <small>versus trailing average</small>
+        </div>
+        <div class="metric">
+          <span>Shipments priced</span>
+          <strong id="shipment-count">0</strong>
+          <small id="issue-count">0 exceptions</small>
+        </div>
+        <div class="metric">
+          <span>Posting status</span>
+          <strong id="posting-status">Review</strong>
+          <small>journal entry generated</small>
+        </div>
+      </section>
+
+      <nav class="tabs" aria-label="Dashboard views">
+        <button class="tab active" data-view="dashboard">Dashboard</button>
+        <button class="tab" data-view="shipments">Shipment audit</button>
+        <button class="tab" data-view="exceptions">Exceptions</button>
+        <button class="tab" data-view="reconciliation">Reconciliation</button>
+        <button class="tab" data-view="journal">Journal entry</button>
+      </nav>
+
+      <section id="dashboard" class="view active">
+        <div class="toolbar">
+          <div>
+            <h2>Carrier Breakdown</h2>
+            <p>Activity-based accrual with historical confidence bands.</p>
+          </div>
+          <button id="export-summary" class="icon-button" title="Download carrier summary CSV">Download summary</button>
+        </div>
+        <div id="carrier-cards" class="carrier-grid"></div>
+        <div class="panel-grid">
+          <section class="panel">
+            <h3>Accrual Composition</h3>
+            <div id="stacked-bars" class="stacked-bars"></div>
+          </section>
+          <section class="panel">
+            <h3>Close Readiness</h3>
+            <div id="readiness-list" class="readiness-list"></div>
+          </section>
+        </div>
+      </section>
+
+      <section id="shipments" class="view">
+        <div class="toolbar">
+          <div>
+            <h2>Shipment Audit Trail</h2>
+            <p>Every shipment shows the rate basis, accessorials, confidence, and flags.</p>
+          </div>
+          <div class="actions">
+            <select id="carrier-filter" aria-label="Filter carrier">
+              <option value="all">All carriers</option>
+              <option value="peak">Peak Logistics</option>
+              <option value="heartland">Heartland Freight</option>
+              <option value="coastal">Coastal Express</option>
+            </select>
+            <button id="export-shipments" class="icon-button" title="Download shipment detail CSV">Download detail</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Shipment</th>
+                <th>Carrier</th>
+                <th>Destination</th>
+                <th>Basis</th>
+                <th>Base</th>
+                <th>Accessorials</th>
+                <th>Total</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="shipment-table"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="exceptions" class="view">
+        <div class="toolbar">
+          <div>
+            <h2>Exception Queue</h2>
+            <p>Items that need review before posting or before the next rate-card refresh.</p>
+          </div>
+        </div>
+        <div id="exception-list" class="exception-list"></div>
+      </section>
+
+      <section id="reconciliation" class="view">
+        <div class="toolbar">
+          <div>
+            <h2>Invoice Reconciliation</h2>
+            <p>Use this once May invoices arrive to compare estimate, actual, and Denise baseline.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Carrier</th>
+                <th>Estimate</th>
+                <th>Actual invoice</th>
+                <th>Variance</th>
+                <th>Denise baseline variance</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+            <tbody id="recon-table"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="journal" class="view">
+        <div class="toolbar">
+          <div>
+            <h2>NetSuite Journal Entry</h2>
+            <p>Debit freight expense by carrier and credit accrued freight payable.</p>
+          </div>
+          <button id="export-journal" class="icon-button" title="Download journal entry CSV">Download JE</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Account</th>
+                <th>Description</th>
+                <th>Debit</th>
+                <th>Credit</th>
+                <th>Memo</th>
+              </tr>
+            </thead>
+            <tbody id="journal-table"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
